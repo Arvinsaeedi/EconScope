@@ -1,13 +1,35 @@
 from pathlib import Path
-
 import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-
 ROOT_DIR = Path(__file__).resolve().parents[1]
-DATA_FILE = ROOT_DIR / "data/processed/inflation_clean.csv"
-SUMMARY_FILE = ROOT_DIR / "data/gold/inflation_summary.csv"
+DATA_DIR = ROOT_DIR / "data/processed"
+SUMMARY_DIR = ROOT_DIR / "data/gold"
+
+INDICATORS = {
+    "Inflation Rate": {
+        "file": "inflation_clean.csv",
+        "summary": "inflation_summary.csv",
+        "label": "Inflation Rate (%)"
+    },
+    "GDP Growth": {
+        "file": "gdp_growth_clean.csv",
+        "summary": "gdp_growth_summary.csv",
+        "label": "GDP Growth (%)"
+    },
+    "GDP per Capita": {
+        "file": "gdp_per_capita_clean.csv",
+        "summary": "gdp_per_capita_summary.csv",
+        "label": "GDP per Capita (Current US$)"
+    }
+}
+
+COUNTRIES = {
+    "IRN": "Iran",
+    "TUR": "Turkey",
+    "SAU": "Saudi Arabia"
+}
 
 st.set_page_config(
     page_title="EconScope",
@@ -17,31 +39,34 @@ st.set_page_config(
 
 st.title("🌍 EconScope")
 st.subheader("Economic Intelligence Dashboard")
-
 st.markdown(
-    "Explore and compare economic indicators across countries."
+    "Explore and compare economic indicators across Iran, Turkey, and Saudi Arabia."
 )
-
-if not DATA_FILE.exists():
-    st.error("Inflation data not found. Run the data pipeline first.")
-    st.stop()
-
-df = pd.read_csv(DATA_FILE)
-
-country_names = {
-    "IRN": "Iran",
-    "TUR": "Turkey",
-    "SAU": "Saudi Arabia"
-}
-
-df["country_name"] = df["country_code"].map(country_names)
 
 st.sidebar.header("Dashboard Filters")
 
-countries = st.sidebar.multiselect(
+selected_indicator = st.sidebar.selectbox(
+    "Select Economic Indicator",
+    options=list(INDICATORS.keys())
+)
+
+config = INDICATORS[selected_indicator]
+data_file = DATA_DIR / config["file"]
+summary_file = SUMMARY_DIR / config["summary"]
+
+if not data_file.exists():
+    st.error(f"Data file not found: {data_file.name}")
+    st.stop()
+
+df = pd.read_csv(data_file)
+df["country_name"] = df["country_code"].map(COUNTRIES)
+
+available_countries = sorted(df["country_name"].dropna().unique())
+
+selected_countries = st.sidebar.multiselect(
     "Select Countries",
-    options=sorted(df["country_name"].dropna().unique()),
-    default=sorted(df["country_name"].dropna().unique())
+    options=available_countries,
+    default=available_countries
 )
 
 min_year = int(df["year"].min())
@@ -55,7 +80,7 @@ year_range = st.sidebar.slider(
 )
 
 filtered_df = df[
-    (df["country_name"].isin(countries))
+    (df["country_name"].isin(selected_countries))
     & (df["year"].between(year_range[0], year_range[1]))
 ]
 
@@ -63,7 +88,7 @@ if filtered_df.empty:
     st.warning("No data available for the selected filters.")
     st.stop()
 
-st.header("Inflation Overview")
+st.header(f"{selected_indicator} Overview")
 
 latest_data = (
     filtered_df.sort_values("year")
@@ -71,28 +96,35 @@ latest_data = (
     .tail(1)
 )
 
-cols = st.columns(max(len(latest_data), 1))
+columns = st.columns(max(len(latest_data), 1))
 
-for col, (_, row) in zip(cols, latest_data.iterrows()):
-    col.metric(
-        label=f"{row['country_name']} - Latest Inflation",
-        value=f"{row['inflation']:.2f}%"
+for column, (_, row) in zip(columns, latest_data.iterrows()):
+    value = row["value"]
+
+    if selected_indicator == "GDP per Capita":
+        formatted_value = f"${value:,.2f}"
+    else:
+        formatted_value = f"{value:.2f}%"
+
+    column.metric(
+        label=f"{row['country_name']} - Latest Value",
+        value=formatted_value
     )
 
 st.divider()
 
-st.header("Inflation Rate Comparison")
+st.header("Historical Comparison")
 
 fig = px.line(
     filtered_df,
     x="year",
-    y="inflation",
+    y="value",
     color="country_name",
     markers=True,
-    title="Annual Inflation Rate by Country",
+    title=f"{selected_indicator} by Country",
     labels={
         "year": "Year",
-        "inflation": "Inflation Rate (%)",
+        "value": config["label"],
         "country_name": "Country"
     }
 )
@@ -106,15 +138,13 @@ st.plotly_chart(fig, use_container_width=True)
 
 st.header("Statistical Summary")
 
-if SUMMARY_FILE.exists():
-    summary = pd.read_csv(SUMMARY_FILE)
-
+if summary_file.exists():
+    summary = pd.read_csv(summary_file)
     summary = summary[
         summary["country_code"].isin(
             filtered_df["country_code"].unique()
         )
     ]
-
     st.dataframe(
         summary,
         use_container_width=True,
