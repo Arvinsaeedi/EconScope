@@ -122,7 +122,7 @@ EconScope/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/EconScope.git
+git clone https://github.com/Arvinsaeedi/EconScope.git
 cd EconScope
 ```
 
