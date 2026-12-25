@@ -1,0 +1,199 @@
+country,country_code,scenario,inflation_weight,growth_weight,income_weight,overall_score,rank
+Saudi Arabia,SAU,1,0,0,100,100.0,1
+Turkiye,TUR,1,0,0,100,21.1,2
+"Iran, Islamic Rep.",IRN,1,0,0,100,0.0,3
+Saudi Arabia,SAU,2,0,10,90,94.76,1
+Turkiye,TUR,2,0,10,90,28.99,2
+"Iran, Islamic Rep.",IRN,2,0,10,90,0.0,3
+Saudi Arabia,SAU,3,0,20,80,89.51,1
+Turkiye,TUR,3,0,20,80,36.88,2
+"Iran, Islamic Rep.",IRN,3,0,20,80,0.0,3
+Saudi Arabia,SAU,4,0,30,70,84.27,1
+Turkiye,TUR,4,0,30,70,44.77,2
+"Iran, Islamic Rep.",IRN,4,0,30,70,0.0,3
+Saudi Arabia,SAU,5,0,40,60,79.02,1
+Turkiye,TUR,5,0,40,60,52.66,2
+"Iran, Islamic Rep.",IRN,5,0,40,60,0.0,3
+Saudi Arabia,SAU,6,0,50,50,73.78,1
+Turkiye,TUR,6,0,50,50,60.55,2
+"Iran, Islamic Rep.",IRN,6,0,50,50,0.0,3
+Saudi Arabia,SAU,7,0,60,40,68.54,1
+Turkiye,TUR,7,0,60,40,68.44,2
+"Iran, Islamic Rep.",IRN,7,0,60,40,0.0,3
+Turkiye,TUR,8,0,70,30,76.33,1
+Saudi Arabia,SAU,8,0,70,30,63.29,2
+"Iran, Islamic Rep.",IRN,8,0,70,30,0.0,3
+Turkiye,TUR,9,0,80,20,84.22,1
+Saudi Arabia,SAU,9,0,80,20,58.05,2
+"Iran, Islamic Rep.",IRN,9,0,80,20,0.0,3
+Turkiye,TUR,10,0,90,10,92.11,1
+Saudi Arabia,SAU,10,0,90,10,52.8,2
+"Iran, Islamic Rep.",IRN,10,0,90,10,0.0,3
+Turkiye,TUR,11,0,100,0,100.0,1
+Saudi Arabia,SAU,11,0,100,0,47.56,2
+"Iran, Islamic Rep.",IRN,11,0,100,0,0.0,3
+Saudi Arabia,SAU,12,10,0,90,100.0,1
+Turkiye,TUR,12,10,0,90,19.23,2
+"Iran, Islamic Rep.",IRN,12,10,0,90,0.0,3
+Saudi Arabia,SAU,13,10,10,80,94.76,1
+Turkiye,TUR,13,10,10,80,27.12,2
+"Iran, Islamic Rep.",IRN,13,10,10,80,0.0,3
+Saudi Arabia,SAU,14,10,20,70,89.51,1
+Turkiye,TUR,14,10,20,70,35.01,2
+"Iran, Islamic Rep.",IRN,14,10,20,70,0.0,3
+Saudi Arabia,SAU,15,10,30,60,84.27,1
+Turkiye,TUR,15,10,30,60,42.9,2
+"Iran, Islamic Rep.",IRN,15,10,30,60,0.0,3
+Saudi Arabia,SAU,16,10,40,50,79.02,1
+Turkiye,TUR,16,10,40,50,50.79,2
+"Iran, Islamic Rep.",IRN,16,10,40,50,0.0,3
+Saudi Arabia,SAU,17,10,50,40,73.78,1
+Turkiye,TUR,17,10,50,40,58.68,2
+"Iran, Islamic Rep.",IRN,17,10,50,40,0.0,3
+Saudi Arabia,SAU,18,10,60,30,68.54,1
+Turkiye,TUR,18,10,60,30,66.57,2
+"Iran, Islamic Rep.",IRN,18,10,60,30,0.0,3
+Turkiye,TUR,19,10,70,20,74.46,1
+Saudi Arabia,SAU,19,10,70,20,63.29,2
+"Iran, Islamic Rep.",IRN,19,10,70,20,0.0,3
+Turkiye,TUR,20,10,80,10,82.35,1
+Saudi Arabia,SAU,20,10,80,10,58.05,2
+"Iran, Islamic Rep.",IRN,20,10,80,10,0.0,3
+Turkiye,TUR,21,10,90,0,90.24,1
+Saudi Arabia,SAU,21,10,90,0,52.8,2
+"Iran, Islamic Rep.",IRN,21,10,90,0,0.0,3
+Saudi Arabia,SAU,22,20,0,80,100.0,1
+Turkiye,TUR,22,20,0,80,17.36,2
+"Iran, Islamic Rep.",IRN,22,20,0,80,0.0,3
+Saudi Arabia,SAU,23,20,10,70,94.76,1
+Turkiye,TUR,23,20,10,70,25.25,2
+"Iran, Islamic Rep.",IRN,23,20,10,70,0.0,3
+Saudi Arabia,SAU,24,20,20,60,89.51,1
+Turkiye,TUR,24,20,20,60,33.14,2
+"Iran, Islamic Rep.",IRN,24,20,20,60,0.0,3
+Saudi Arabia,SAU,25,20,30,50,84.27,1
+Turkiye,TUR,25,20,30,50,41.03,2
+"Iran, Islamic Rep.",IRN,25,20,30,50,0.0,3
+Saudi Arabia,SAU,26,20,40,40,79.02,1
+Turkiye,TUR,26,20,40,40,48.92,2
+"Iran, Islamic Rep.",IRN,26,20,40,40,0.0,3
+Saudi Arabia,SAU,27,20,50,30,73.78,1
+Turkiye,TUR,27,20,50,30,56.81,2
+"Iran, Islamic Rep.",IRN,27,20,50,30,0.0,3
+Saudi Arabia,SAU,28,20,60,20,68.54,1
+Turkiye,TUR,28,20,60,20,64.7,2
+"Iran, Islamic Rep.",IRN,28,20,60,20,0.0,3
+Turkiye,TUR,29,20,70,10,72.59,1
+Saudi Arabia,SAU,29,20,70,10,63.29,2
+"Iran, Islamic Rep.",IRN,29,20,70,10,0.0,3
+Turkiye,TUR,30,20,80,0,80.48,1
+Saudi Arabia,SAU,30,20,80,0,58.05,2
+"Iran, Islamic Rep.",IRN,30,20,80,0,0.0,3
+Saudi Arabia,SAU,31,30,0,70,100.0,1
+Turkiye,TUR,31,30,0,70,15.49,2
+"Iran, Islamic Rep.",IRN,31,30,0,70,0.0,3
+Saudi Arabia,SAU,32,30,10,60,94.76,1
+Turkiye,TUR,32,30,10,60,23.38,2
+"Iran, Islamic Rep.",IRN,32,30,10,60,0.0,3
+Saudi Arabia,SAU,33,30,20,50,89.51,1
+Turkiye,TUR,33,30,20,50,31.27,2
+"Iran, Islamic Rep.",IRN,33,30,20,50,0.0,3
+Saudi Arabia,SAU,34,30,30,40,84.27,1
+Turkiye,TUR,34,30,30,40,39.16,2
+"Iran, Islamic Rep.",IRN,34,30,30,40,0.0,3
+Saudi Arabia,SAU,35,30,40,30,79.02,1
+Turkiye,TUR,35,30,40,30,47.05,2
+"Iran, Islamic Rep.",IRN,35,30,40,30,0.0,3
+Saudi Arabia,SAU,36,30,50,20,73.78,1
+Turkiye,TUR,36,30,50,20,54.94,2
+"Iran, Islamic Rep.",IRN,36,30,50,20,0.0,3
+Saudi Arabia,SAU,37,30,60,10,68.54,1
+Turkiye,TUR,37,30,60,10,62.83,2
+"Iran, Islamic Rep.",IRN,37,30,60,10,0.0,3
+Turkiye,TUR,38,30,70,0,70.72,1
+Saudi Arabia,SAU,38,30,70,0,63.29,2
+"Iran, Islamic Rep.",IRN,38,30,70,0,0.0,3
+Saudi Arabia,SAU,39,40,0,60,100.0,1
+Turkiye,TUR,39,40,0,60,13.62,2
+"Iran, Islamic Rep.",IRN,39,40,0,60,0.0,3
+Saudi Arabia,SAU,40,40,10,50,94.76,1
+Turkiye,TUR,40,40,10,50,21.51,2
+"Iran, Islamic Rep.",IRN,40,40,10,50,0.0,3
+Saudi Arabia,SAU,41,40,20,40,89.51,1
+Turkiye,TUR,41,40,20,40,29.4,2
+"Iran, Islamic Rep.",IRN,41,40,20,40,0.0,3
+Saudi Arabia,SAU,42,40,30,30,84.27,1
+Turkiye,TUR,42,40,30,30,37.29,2
+"Iran, Islamic Rep.",IRN,42,40,30,30,0.0,3
+Saudi Arabia,SAU,43,40,40,20,79.02,1
+Turkiye,TUR,43,40,40,20,45.18,2
+"Iran, Islamic Rep.",IRN,43,40,40,20,0.0,3
+Saudi Arabia,SAU,44,40,50,10,73.78,1
+Turkiye,TUR,44,40,50,10,53.07,2
+"Iran, Islamic Rep.",IRN,44,40,50,10,0.0,3
+Saudi Arabia,SAU,45,40,60,0,68.54,1
+Turkiye,TUR,45,40,60,0,60.96,2
+"Iran, Islamic Rep.",IRN,45,40,60,0,0.0,3
+Saudi Arabia,SAU,46,50,0,50,100.0,1
+Turkiye,TUR,46,50,0,50,11.75,2
+"Iran, Islamic Rep.",IRN,46,50,0,50,0.0,3
+Saudi Arabia,SAU,47,50,10,40,94.76,1
+Turkiye,TUR,47,50,10,40,19.64,2
+"Iran, Islamic Rep.",IRN,47,50,10,40,0.0,3
+Saudi Arabia,SAU,48,50,20,30,89.51,1
+Turkiye,TUR,48,50,20,30,27.53,2
+"Iran, Islamic Rep.",IRN,48,50,20,30,0.0,3
+Saudi Arabia,SAU,49,50,30,20,84.27,1
+Turkiye,TUR,49,50,30,20,35.42,2
+"Iran, Islamic Rep.",IRN,49,50,30,20,0.0,3
+Saudi Arabia,SAU,50,50,40,10,79.02,1
+Turkiye,TUR,50,50,40,10,43.31,2
+"Iran, Islamic Rep.",IRN,50,50,40,10,0.0,3
+Saudi Arabia,SAU,51,50,50,0,73.78,1
+Turkiye,TUR,51,50,50,0,51.2,2
+"Iran, Islamic Rep.",IRN,51,50,50,0,0.0,3
+Saudi Arabia,SAU,52,60,0,40,100.0,1
+Turkiye,TUR,52,60,0,40,9.88,2
+"Iran, Islamic Rep.",IRN,52,60,0,40,0.0,3
+Saudi Arabia,SAU,53,60,10,30,94.76,1
+Turkiye,TUR,53,60,10,30,17.77,2
+"Iran, Islamic Rep.",IRN,53,60,10,30,0.0,3
+Saudi Arabia,SAU,54,60,20,20,89.51,1
+Turkiye,TUR,54,60,20,20,25.66,2
+"Iran, Islamic Rep.",IRN,54,60,20,20,0.0,3
+Saudi Arabia,SAU,55,60,30,10,84.27,1
+Turkiye,TUR,55,60,30,10,33.55,2
+"Iran, Islamic Rep.",IRN,55,60,30,10,0.0,3
+Saudi Arabia,SAU,56,60,40,0,79.02,1
+Turkiye,TUR,56,60,40,0,41.44,2
+"Iran, Islamic Rep.",IRN,56,60,40,0,0.0,3
+Saudi Arabia,SAU,57,70,0,30,100.0,1
+Turkiye,TUR,57,70,0,30,8.01,2
+"Iran, Islamic Rep.",IRN,57,70,0,30,0.0,3
+Saudi Arabia,SAU,58,70,10,20,94.76,1
+Turkiye,TUR,58,70,10,20,15.9,2
+"Iran, Islamic Rep.",IRN,58,70,10,20,0.0,3
+Saudi Arabia,SAU,59,70,20,10,89.51,1
+Turkiye,TUR,59,70,20,10,23.79,2
+"Iran, Islamic Rep.",IRN,59,70,20,10,0.0,3
+Saudi Arabia,SAU,60,70,30,0,84.27,1
+Turkiye,TUR,60,70,30,0,31.68,2
+"Iran, Islamic Rep.",IRN,60,70,30,0,0.0,3
+Saudi Arabia,SAU,61,80,0,20,100.0,1
+Turkiye,TUR,61,80,0,20,6.14,2
+"Iran, Islamic Rep.",IRN,61,80,0,20,0.0,3
+Saudi Arabia,SAU,62,80,10,10,94.76,1
+Turkiye,TUR,62,80,10,10,14.03,2
+"Iran, Islamic Rep.",IRN,62,80,10,10,0.0,3
+Saudi Arabia,SAU,63,80,20,0,89.51,1
+Turkiye,TUR,63,80,20,0,21.92,2
+"Iran, Islamic Rep.",IRN,63,80,20,0,0.0,3
+Saudi Arabia,SAU,64,90,0,10,100.0,1
+Turkiye,TUR,64,90,0,10,4.27,2
+"Iran, Islamic Rep.",IRN,64,90,0,10,0.0,3
+Saudi Arabia,SAU,65,90,10,0,94.76,1
+Turkiye,TUR,65,90,10,0,12.16,2
+"Iran, Islamic Rep.",IRN,65,90,10,0,0.0,3
+Saudi Arabia,SAU,66,100,0,0,100.0,1
+Turkiye,TUR,66,100,0,0,2.4,2
+"Iran, Islamic Rep.",IRN,66,100,0,0,0.0,3

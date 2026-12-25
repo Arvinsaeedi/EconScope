@@ -1,0 +1,4 @@
+country,country_code,first_place,second_place,third_place,average_rank,min_score,max_score,average_score,first_place_pct,second_place_pct,third_place_pct
+"Iran, Islamic Rep.",IRN,0,0,66,3.0,0.0,0.0,0.0,0.0,0.0,100.0
+Saudi Arabia,SAU,56,10,0,1.15,47.56,100.0,82.52,84.85,15.15,0.0
+Turkiye,TUR,10,56,0,1.85,2.4,100.0,41.17,15.15,84.85,0.0

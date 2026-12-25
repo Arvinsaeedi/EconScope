@@ -1,0 +1,13 @@
+country,country_code,scenario,overall_score,rank
+Saudi Arabia,SAU,Equal Weights,82.52,1
+Turkiye,TUR,Equal Weights,41.17,2
+"Iran, Islamic Rep.",IRN,Equal Weights,0.0,3
+Saudi Arabia,SAU,Growth Focus,73.78,1
+Turkiye,TUR,Growth Focus,55.88,2
+"Iran, Islamic Rep.",IRN,Growth Focus,0.0,3
+Saudi Arabia,SAU,Income Focus,86.89,1
+Turkiye,TUR,Income Focus,36.15,2
+"Iran, Islamic Rep.",IRN,Income Focus,0.0,3
+Saudi Arabia,SAU,Stability Focus,86.89,1
+Turkiye,TUR,Stability Focus,31.48,2
+"Iran, Islamic Rep.",IRN,Stability Focus,0.0,3
