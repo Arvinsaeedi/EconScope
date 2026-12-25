@@ -4,12 +4,11 @@
 
 EconScope is a data-driven economic analysis project designed to collect, process, analyze, and visualize economic indicators across Iran, Türkiye, and Saudi Arabia.
 
-The project uses World Bank Open Data and follows a Bronze–Silver–Gold data architecture to transform raw economic data into analytical insights and interactive visualizations.
+The project uses the World Bank Open Data API and follows a Bronze–Silver–Gold data architecture to transform raw economic data into structured analytical insights and interactive visualizations.
 
 ## Dashboard Preview
 
 ![EconScope Dashboard](docs/images/dashboard.png)
-
 
 ## Key Features
 
@@ -22,7 +21,8 @@ The project uses World Bank Open Data and follows a Bronze–Silver–Gold data 
 - Comparative country rankings.
 - Experimental composite Economic Performance Score.
 - Interactive dashboard with country, indicator, and year filters.
-- Automated data pipeline.
+- Automated end-to-end data pipeline.
+- Automated data quality testing.
 
 ## Countries Covered
 
@@ -35,8 +35,9 @@ The project uses World Bank Open Data and follows a Bronze–Silver–Gold data 
 | Indicator | Description |
 |---|---|
 | Inflation | Annual consumer price inflation (%) |
-| GDP Growth | Annual GDP growth (%) |
+| GDP Growth | Annual GDP growth rate (%) |
 | GDP per Capita | GDP per capita (Current US$) |
+| GDP per Capita (PPP) | GDP per capita, PPP (Constant 2021 International $) |
 
 **Data Period:** 2000–2025
 
@@ -49,28 +50,31 @@ EconScope implements a Bronze–Silver–Gold architecture:
 | Layer | Description | Storage |
 |---|---|---|
 | Bronze | Raw data retrieved from the World Bank API | JSON |
-| Silver | Cleaned and structured economic data | CSV |
-| Gold | Statistical summaries, trends, rankings, and performance scores | CSV |
+| Silver | Cleaned and structured economic datasets | CSV |
+| Gold | Statistical summaries, trend analysis, rankings, and performance scores | CSV |
 
 ### Pipeline Workflow
 
 1. **Extraction:** Retrieve economic indicators through the World Bank API.
 2. **Transformation:** Clean data, handle missing values, and prepare structured datasets.
-3. **Analysis:** Generate statistical summaries, trend comparisons, and country rankings.
-4. **Scoring:** Calculate an experimental composite economic performance score.
-5. **Visualization:** Present analytical results through an interactive Streamlit dashboard.
+3. **Statistical Analysis:** Generate descriptive statistics and summary reports.
+4. **Trend Analysis:** Produce decade comparisons, yearly changes, and country rankings.
+5. **Scoring:** Calculate an experimental composite economic performance score.
+6. **Visualization:** Present analytical results through an interactive Streamlit dashboard.
 
 ## Economic Performance Score
 
 EconScope includes an experimental composite scoring model based on three indicators:
 
-- Inflation (lower is better).
-- GDP Growth (higher is better).
-- GDP per Capita (higher is better).
+- **Inflation:** Lower values are considered better.
+- **GDP Growth:** Higher values are considered better.
+- **GDP per Capita (PPP):** Higher values are considered better.
 
-The indicators are normalized using Min-Max normalization and combined with equal weights to produce a score between 0 and 100.
+The model applies Min-Max normalization to convert indicator values into scores between 0 and 100.
 
-**Note:** This score is an experimental comparative index, not an official measure of economic welfare or development. Results depend on the selected countries, indicators, time period, and weighting methodology.
+The normalized scores are combined using equal weights to calculate an overall economic performance score.
+
+**Methodological Note:** This is an experimental comparative index, not an official measure of economic welfare or development. Results depend on the selected countries, indicators, time period, and weighting methodology.
 
 ## Technology Stack
 
@@ -79,7 +83,7 @@ The indicators are normalized using Min-Max normalization and combined with equa
 - **Requests** – API integration.
 - **Streamlit** – Interactive dashboard.
 - **Plotly** – Data visualization.
-- **Unittest** – Data quality testing.
+- **Unittest** – Automated data quality testing.
 - **World Bank Open Data API** – Economic data source.
 
 ## Project Structure
@@ -113,6 +117,9 @@ EconScope/
 │   └── test_data_quality.py
 │
 ├── docs/
+│   └── images/
+│       └── dashboard.png
+│
 ├── requirements.txt
 └── README.md
 ```
@@ -135,11 +142,13 @@ python -m venv .venv
 Activate it:
 
 **Windows (Git Bash):**
+
 ```bash
 source .venv/Scripts/activate
 ```
 
 **Linux / macOS:**
+
 ```bash
 source .venv/bin/activate
 ```
@@ -174,7 +183,7 @@ streamlit run dashboard/app.py
 
 The interactive dashboard provides:
 
-- **Overview:** Key economic indicators and statistical summaries.
+- **Overview:** Latest economic indicators and statistical summaries.
 - **Historical Trends:** Long-term economic indicator comparisons.
 - **Decade Comparison:** Comparison of average indicators across decades.
 - **Yearly Changes:** Year-over-year percentage changes.

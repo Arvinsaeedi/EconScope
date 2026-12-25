@@ -9,7 +9,8 @@ COUNTRIES = ["IRN", "TUR", "SAU"]
 INDICATORS = {
     "inflation": "FP.CPI.TOTL.ZG",
     "gdp_growth": "NY.GDP.MKTP.KD.ZG",
-    "gdp_per_capita": "NY.GDP.PCAP.CD"
+    "gdp_per_capita": "NY.GDP.PCAP.CD",
+    "gdp_per_capita_ppp": "NY.GDP.PCAP.PP.KD"
 }
 
 BASE_URL = "https://api.worldbank.org/v2"

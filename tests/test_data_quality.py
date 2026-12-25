@@ -10,7 +10,8 @@ DATA_DIR = Path("data/processed")
 INDICATORS = [
     "inflation",
     "gdp_growth",
-    "gdp_per_capita"
+    "gdp_per_capita",
+    "gdp_per_capita_ppp"
 ]
 
 VALID_COUNTRIES = ["IRN", "TUR", "SAU"]

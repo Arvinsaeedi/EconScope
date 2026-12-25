@@ -16,6 +16,7 @@ COUNTRIES = {
     "SAU": "Saudi Arabia"
 }
 
+
 INDICATORS = {
     "Inflation Rate": {
         "file": "inflation_clean.csv",
@@ -43,8 +44,18 @@ INDICATORS = {
         "ranking": "gdp_per_capita_country_ranking.csv",
         "unit": "US$",
         "description": "GDP per capita in current US dollars"
+    },
+    "GDP per Capita (PPP)": {
+        "file": "gdp_per_capita_ppp_clean.csv",
+        "summary": "gdp_per_capita_ppp_summary.csv",
+        "decade": "gdp_per_capita_ppp_decade_comparison.csv",
+        "yearly": "gdp_per_capita_ppp_yearly_changes.csv",
+        "ranking": "gdp_per_capita_ppp_country_ranking.csv",
+        "unit": "Int'l $",
+        "description": "GDP per capita, PPP (constant 2021 international dollars)"
     }
 }
+
 
 
 st.set_page_config(
@@ -113,10 +124,11 @@ if filtered_df.empty:
     st.stop()
 
 
+
 def format_value(value):
-    if config["unit"] == "US$":
-        return f"${value:,.2f}"
-    return f"{value:.2f}%"
+    if config["unit"] == "%":
+        return f"{value:.2f}%"
+    return f"{config['unit']} {value:,.2f}"
 
 
 st.caption(config["description"])
@@ -398,7 +410,7 @@ with score_tab:
             score_columns = [
                 "inflation",
                 "gdp_growth",
-                "gdp_per_capita"
+                "gdp_per_capita_ppp"
             ]
 
             score_melted = selected_score_df.melt(

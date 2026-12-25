@@ -5,7 +5,8 @@ import pandas as pd
 INDICATORS = [
     "inflation",
     "gdp_growth",
-    "gdp_per_capita"
+    "gdp_per_capita",
+    "gdp_per_capita_ppp"
 ]
 
 DATA_DIR = Path("data/processed")
@@ -50,7 +51,6 @@ def analyze_yearly_changes(indicator):
     print(f"Yearly change analysis saved: {output_file}")
 
 
-
 def analyze_country_ranking(indicator):
     file_path = DATA_DIR / f"{indicator}_clean.csv"
     df = pd.read_csv(file_path)
@@ -62,7 +62,7 @@ def analyze_country_ranking(indicator):
     )
 
     # Lower inflation is better.
-    # Higher GDP growth and GDP per capita are better.
+    # Higher values are better for the other indicators.
     ascending = indicator == "inflation"
 
     ranking = ranking.sort_values(
@@ -79,6 +79,7 @@ def analyze_country_ranking(indicator):
     print(f"\nCountry ranking: {indicator}")
     print(ranking.to_string(index=False))
     print(f"Saved to: {output_file}")
+
 
 def run_trend_analysis():
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)

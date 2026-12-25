@@ -2,7 +2,12 @@ import json
 from pathlib import Path
 import pandas as pd
 
-INDICATORS = ["inflation", "gdp_growth", "gdp_per_capita"]
+INDICATORS = [
+    "inflation",
+    "gdp_growth",
+    "gdp_per_capita",
+    "gdp_per_capita_ppp"
+]
 
 def clean_indicator(indicator_name):
     input_file = Path("data/raw") / f"{indicator_name}_raw.json"

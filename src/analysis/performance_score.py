@@ -8,7 +8,7 @@ OUTPUT_DIR = Path("data/gold")
 INDICATORS = {
     "inflation": False,
     "gdp_growth": True,
-    "gdp_per_capita": True
+    "gdp_per_capita_ppp": True
 }
 
 
