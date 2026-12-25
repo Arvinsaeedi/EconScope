@@ -6,6 +6,11 @@ EconScope is a data-driven economic analysis project designed to collect, proces
 
 The project uses World Bank Open Data and follows a Bronze–Silver–Gold data architecture to transform raw economic data into analytical insights and interactive visualizations.
 
+## Dashboard Preview
+
+![EconScope Dashboard](docs/images/dashboard.png)
+
+
 ## Key Features
 
 - Automated data ingestion from the World Bank Open Data API.
